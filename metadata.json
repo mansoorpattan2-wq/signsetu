@@ -1,0 +1,6 @@
+{
+  "name": "SignSetu",
+  "description": "Gemini-powered ISL, ASL, and BSL sign-language training platform. Your hands have a voice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
